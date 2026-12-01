@@ -49,3 +49,8 @@ If you rename the repository, update `base`, favicon path, sitemap hostname, and
 ## Research and contributions
 
 Start with [sources and methodology](docs/guide/sources.md). When updating a role, distinguish job-ad observations from interpretation, record the date and location of the evidence, and avoid treating one employer’s title as an industry-wide standard.
+
+## Build A/B
+
+[Both live layouts, case studies, résumé draft, setup and checks](https://jovandon9.github.io/IS117007-portfolio/build-ab)
+

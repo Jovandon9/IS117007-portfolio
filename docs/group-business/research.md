@@ -110,3 +110,8 @@ Codex inspected sources, drafted comparisons/personas/alternatives, calculated s
 **Short change/open-issue note:** Research proposal prepared from three inspected reference sites and Chase's Atlas. Proposed audience and position selected for team review. The record location and Atlas reference are confirmed by Jovan. Chase's contribution/approval, actual peer feedback, any resulting change and reviewer retry remain open. This GitHub record does not submit coursework to Canvas.
 
 [Assignment](https://njit.instructure.com/courses/70711/assignments/769114) · [Group requirements](https://kaw393939.github.io/is117-demo-days/projects/group-project) · [Research process](https://kaw393939.github.io/is117-demo-days/process/research-to-features#research-review).
+
+## Portfolio Build A/B
+
+[Open Build A/B](/build-ab) for both live layouts, case studies, résumé draft, repository/setup, check results and the layout decision. Personal details and peer review remain pending.
+

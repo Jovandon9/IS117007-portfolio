@@ -1,0 +1,58 @@
+<script setup lang="ts">
+import { withBase } from 'vitepress'
+defineProps<{ variant: 'a' | 'b' }>()
+const projects = [
+  { id: '01', title: 'Iced-T', category: 'Brand design · T-shirt storefront', status: 'Implemented demo', description: 'A restrained storefront for a classic white tee. Audience, typography, and voluntary interactions support a confident brand.', role: 'I guided the AI by choosing archetypes and themes and narrowing the project requirements. The record also documents my audience and visual-direction choices.', href: '/portfolio/tshirt', code: 'https://github.com/Jovandon9/is117-brand-studio', detail: 'Read T-shirt case study' },
+  { id: '02', title: 'T-shirt group project', category: 'Group case study · Scope to confirm', status: 'Confirmation pending', description: 'Jovan identifies the T-shirt website as the likely group project. Whether this is Iced-T or a separate group storefront still needs confirmation.', role: 'I guided AI by choosing archetypes and themes and narrowing requirements. Team members, shared code and the division of work still need confirmation.', href: '/portfolio/group', code: 'https://github.com/Jovandon9/is117-brand-studio', detail: 'Read group case study' }
+]
+</script>
+
+<template>
+  <div class="portfolio-layout" :class="`portfolio-${variant}`">
+    <header class="portfolio-intro">
+      <p class="portfolio-kicker">JOVAN FERNANDEZ / SELECTED COURSE WORK · LAYOUT {{ variant.toUpperCase() }}</p>
+      <h1>Small projects.<br>Visible decisions.</h1>
+      <p class="portfolio-lead">Brand design, web development, and AI career research—with the evidence and unfinished work in view.</p>
+      <nav aria-label="Portfolio shortcuts" class="portfolio-actions">
+        <a href="#projects">Explore projects</a>
+        <a :href="withBase('/portfolio/resume')">Résumé draft</a>
+        <a :href="withBase('/build-ab')">Build A/B & checks</a>
+      </nav>
+    </header>
+    <div class="portfolio-body">
+      <aside class="portfolio-profile" aria-label="Profile and code">
+        <p class="portfolio-kicker">PROFILE / SOURCE</p>
+        <h2>Meet the work.</h2>
+        <p>Two projects, documented decisions, and an honest account of AI assistance.</p>
+        <a href="https://github.com/Jovandon9">GitHub profile ↗</a>
+        <a href="https://www.linkedin.com/in/jovan-fernandez-67246a300/">LinkedIn profile ↗</a>
+        <a href="https://github.com/Jovandon9/IS117007-portfolio">Portfolio repository ↗</a>
+        <a :href="withBase('/portfolio/resume')">Open résumé draft →</a>
+      </aside>
+      <section id="projects" class="portfolio-projects" aria-labelledby="projects-title">
+        <h2 id="projects-title">Selected projects</h2>
+        <div class="portfolio-cards">
+          <article v-for="project in projects" :key="project.id" class="portfolio-card">
+            <div class="portfolio-cover" :class="`cover-${project.id}`" aria-hidden="true"><span>{{ project.id }}</span><strong>{{ project.title }}</strong></div>
+            <div class="portfolio-card-content">
+              <p class="portfolio-kicker">{{ project.category }}</p>
+              <h3>{{ project.title }}</h3><span class="portfolio-status">{{ project.status }}</span>
+              <p>{{ project.description }}</p>
+              <h4>My part · documented so far</h4><p>{{ project.role }}</p>
+              <a :href="withBase(project.href)">{{ project.detail }} →</a>
+              <a :href="project.code">Open project code ↗</a>
+            </div>
+          </article>
+        </div>
+      </section>
+    </div>
+    <footer class="portfolio-note">AI helped draft and implement this presentation. Jovan supplied his contribution statement and résumé. Final submission is on hold. <a :href="withBase('/build-ab#authorship-and-status')">See authorship and status.</a></footer>
+  </div>
+</template>
+
+<style scoped>
+.portfolio-layout{--ink:#183139;--paper:#f5f4ef;--accent:#17604f;background:var(--paper);color:var(--ink);padding:54px max(24px,calc((100% - 1180px)/2));font-family:var(--vp-font-family-base)}
+.portfolio-kicker{font-size:11px;font-weight:750;letter-spacing:.12em;text-transform:uppercase}.portfolio-intro{padding:24px 0 48px;border-bottom:1px solid #b8c6be}.portfolio-intro h1{font-size:clamp(42px,6vw,76px);font-weight:650;line-height:1.06;letter-spacing:-.045em;margin:22px 0}.portfolio-lead{font-size:18px;line-height:1.7;max-width:610px}.portfolio-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}.portfolio-actions a{padding:12px 18px;border:1px solid var(--ink);border-radius:4px}.portfolio-actions a:first-child{background:var(--ink);color:white}.portfolio-body{display:grid;grid-template-columns:220px 1fr;gap:50px;padding-top:44px}.portfolio-profile h2{font-size:26px;font-weight:650;margin:16px 0}.portfolio-profile p{line-height:1.7}.portfolio-profile a{display:block;margin:18px 0}.portfolio-pending{font-size:14px}.portfolio-projects>h2{font-size:24px;font-weight:650;margin-bottom:22px}.portfolio-cards{display:grid;grid-template-columns:1fr 1fr;gap:22px}.portfolio-card{background:#fff;border:1px solid #ccd4cd;border-radius:8px;overflow:hidden}.portfolio-cover{min-height:165px;padding:22px;display:flex;flex-direction:column;justify-content:space-between;background:#e0e8e0}.portfolio-cover span{font-size:13px}.portfolio-cover strong{font-size:32px;letter-spacing:-.04em;line-height:1.1}.cover-01 strong{letter-spacing:.08em;text-transform:uppercase;border-bottom:3px solid #27649a;width:max-content}.cover-02{background:#1b4147;color:#f3f5ec}.portfolio-card-content{padding:24px}.portfolio-card h3{font-size:25px;font-weight:650;margin:12px 0}.portfolio-status{display:inline-block;font-size:12px;background:#e8eee5;border-radius:20px;padding:3px 10px}.portfolio-card p{line-height:1.7;margin:16px 0}.portfolio-card h4{font-weight:700;font-size:14px}.portfolio-card a{display:block;margin-top:16px}.portfolio-layout a{font-weight:600;text-decoration:underline;text-underline-offset:4px}.portfolio-layout a:focus-visible{outline:3px solid #c65a14;outline-offset:5px}.portfolio-note{border-top:1px solid #b8c6be;margin-top:48px;padding-top:24px;font-size:13px;line-height:1.7}.portfolio-b{--paper:#f7efe5;--ink:#362b36;--accent:#a7462c}.portfolio-b .portfolio-intro{max-width:850px}.portfolio-b .portfolio-intro h1{font-family:Georgia,serif;font-weight:400}.portfolio-b .portfolio-body{grid-template-columns:1fr 250px}.portfolio-b .portfolio-profile{grid-column:2;grid-row:1}.portfolio-b .portfolio-projects{grid-column:1;grid-row:1}.portfolio-b .portfolio-cards{grid-template-columns:1fr}.portfolio-b .portfolio-card{display:grid;grid-template-columns:30% 1fr;border-radius:0}.portfolio-b .portfolio-cover{background:#e6c7b2}.portfolio-b .cover-02{background:#5b4657}.portfolio-b .portfolio-cover strong{font-family:Georgia,serif;font-size:27px;overflow-wrap:anywhere;max-width:100%}.portfolio-b .portfolio-status{background:#f1e3d6}
+@media(max-width:850px){.portfolio-body,.portfolio-b .portfolio-body{grid-template-columns:1fr;gap:32px}.portfolio-profile,.portfolio-b .portfolio-profile{grid-column:1;grid-row:2}.portfolio-projects,.portfolio-b .portfolio-projects{grid-column:1;grid-row:1}}
+@media(max-width:580px){.portfolio-layout{padding:28px 20px}.portfolio-cards{grid-template-columns:1fr}.portfolio-b .portfolio-card{grid-template-columns:1fr}.portfolio-cover{min-height:130px}.portfolio-intro{padding-top:0}.portfolio-actions{flex-direction:column;align-items:flex-start}}
+</style>
