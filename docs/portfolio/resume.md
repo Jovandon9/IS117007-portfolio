@@ -39,11 +39,11 @@ Guided AI by choosing archetypes and themes and narrowing project requirements. 
 
 [Case study](/portfolio/tshirt) · [Code](https://github.com/Jovandon9/is117-brand-studio)
 
-### Group project — confirmation pending
+### AI Career Atlas — group project, in progress
 
-Jovan identifies the T-shirt website as the likely group project. Team membership, repository and the division of work need confirmation before adding a separate experience claim.
+Helped guide AI through project direction and requirements. The live VitePress guide includes emerging AI role profiles, job examples and roadmap tools. Detailed teammate contributions remain to be recorded.
 
-[Group case-study draft](/portfolio/group)
+[Group case study](/portfolio/group) · [Live Atlas](/) · [Code](https://github.com/Jovandon9/IS117007-portfolio)
 
 ### Queuing Theory Program
 

@@ -1,6 +1,6 @@
 # Build A/B
 
-Two presentations of the same work. The assignment’s two-project scope still needs confirmation. One record for live layouts, source, checks and the decision.
+Two presentations of the same work: Iced-T and AI Career Atlas. One record for live layouts, source, checks and the decision.
 
 **Draft build: final submission on hold at Jovan’s request; independent peer review pending.** December 1, 2026.
 
@@ -16,7 +16,7 @@ Both use the same content, links and résumé draft. Classmates can open these p
 | Item | Current version | Source |
 | --- | --- | --- |
 | T-shirt | [Case study](/portfolio/tshirt) | [T-shirt repository](https://github.com/Jovandon9/is117-brand-studio) |
-| Group | [Group draft](/portfolio/group): likely T-shirt website; identity pending | [Known T-shirt repo](https://github.com/Jovandon9/is117-brand-studio); group repo confirmation pending |
+| Group | [AI Career Atlas case study](/portfolio/group), [live Atlas](/) | [Group/portfolio repository](https://github.com/Jovandon9/IS117007-portfolio) |
 | Portfolio | [A](/portfolio/a), [B](/portfolio/b) | [Portfolio repository](https://github.com/Jovandon9/IS117007-portfolio) |
 | Résumé | [Résumé draft](/portfolio/resume) | Based on the supplied 2026 résumé; final review pending |
 | Profiles | [Real GitHub profile](https://github.com/Jovandon9) | [Real LinkedIn profile](https://www.linkedin.com/in/jovan-fernandez-67246a300/) |
@@ -25,7 +25,7 @@ Both use the same content, links and résumé draft. Classmates can open these p
 
 Codex drafted the case studies, résumé outline and both layouts, and implemented their shared Vue component and styling. Existing project records support the attributed decisions. Jovan confirmed that he guided AI by choosing archetypes and themes and narrowing requirements. This credits design direction and requirements refinement, not independent coding. His supplied résumé informs the public draft.
 
-Finished here: two layouts, shared case studies, source links, résumé outline and comparison record. Pending: final résumé review, further group contribution details, peer observations and Jovan’s choice. Final submission is on hold. Jovan identifies the T-shirt website as the likely group project; whether it is Iced-T or a separate site remains unresolved. The earlier AI Career Launch Lab record is separate prior research. Career reflection stays private in Canvas and is not included here.
+Finished here: two layouts, shared case studies, source links, résumé outline and comparison record. Pending: final résumé review, further group contribution details, peer observations and Jovan’s choice. Final submission is on hold. Jovan confirmed AI Career Atlas as the group project. The Atlas is live; the Career Launch Lab business workflow in the research record remains a separate proposal. Career reflection stays private in Canvas and is not included here.
 
 ## Repository and setup
 
@@ -42,7 +42,7 @@ The existing GitHub Actions workflow builds and tests before deploying Pages. Vi
 
 ## Same checks in both layouts
 
-Assistant checks on December 1, 2026: production build and all six existing tests passed, including rendered local links, anchors and assets. Both live layouts rendered in the browser. In each layout, the T-shirt case study, group draft and résumé links were clicked and opened the expected page. Both exposed the supplied GitHub and LinkedIn links and repository destinations. GitHub profile and repository HTTP checks returned 200. LinkedIn opened a sign-in wall, so profile contents could not be inspected. The screenshot review covered the browser’s current approximately 700px-wide view; full mobile/desktop and keyboard testing remain pending. These are assistant checks, not classmate observations or peer acceptance.
+Assistant checks on December 1, 2026: production build and all six existing tests passed, including rendered local links, anchors and assets. Both live layouts rendered in the browser. In each layout, the T-shirt case study, group case-study and résumé links were clicked and opened the expected page. Both exposed the supplied GitHub and LinkedIn links and repository destinations. GitHub profile and repository HTTP checks returned 200. LinkedIn opened a sign-in wall, so profile contents could not be inspected. The screenshot review covered the browser’s current approximately 700px-wide view; full mobile/desktop and keyboard testing remain pending. These are assistant checks, not classmate observations or peer acceptance.
 
 | Task, without coaching | A peer result | B peer result |
 | --- | --- | --- |
