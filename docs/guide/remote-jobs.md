@@ -105,3 +105,8 @@ When review resumes, ask a partner to open Quora's responsibilities, identify th
 
 **AI assistance:** Codex helped compare the descriptions, organize the evidence, and draft the documentation and private submission. Employer facts were checked against the original pages during preparation. Audience needs and future results remain unverified; AI-generated suggestions are not evidence.
 
+
+
+### December 1 source-to-decision audit — issue #11
+
+Codex reopened the original Quora ML new-grad posting in the browser. Its responsibilities still include offline evaluation, experiments and monitoring, plus investigating failures. The description and application route were visible. This is a dated observation, not assurance of hiring availability. The existing research chain is coherent: employer evaluation/failure work → a small rules baseline as an editorial learning exercise → expected/observed rows and a difficult case. The exercise remains planned and does not demonstrate production LLM expertise. Chase’s independent trace and narrow-screen retry remain pending in [#11](https://github.com/Jovandon9/IS117007-portfolio/issues/11).

@@ -4,7 +4,7 @@ November 11, 2026 · Codex assisted with issue review, implementation and checks
 
 **Decision: implement all nine suggestions.** They address concrete student tasks while preserving the career-research scope and existing research record. Personal reflections and eligibility circumstances remain private.
 
-Issues remain open for reviewer retry. The results below are observed assistant checks, not peer acceptance or resolution.
+Issues #1–#9 are closed on GitHub. Their implementation is recorded in PR #10, but independent reviewer acceptance is not documented. Open review #11 tracks the outstanding retry. The results below are assistant checks, not peer acceptance.
 
 | Feedback | Decision and change | Observed verification | Reviewer retry |
 | --- | --- | --- | --- |
@@ -25,3 +25,17 @@ The production build and automated checks cover rendered content, local links/an
 No fresh availability check is implied for the six November 5 records. The proposed moderation baseline in the earlier research record remains future work, separate from these website changes. A narrow-screen check and independent reviewer retry remain pending.
 
 Before resolving each issue, record new feedback, the owner's decision, the relevant commit/PR, actual verification and reviewer retry. If a criterion fails, keep it open with a concrete next step.
+
+
+## December 1 issue audit
+
+Jovan requested an issue review and fixes. The repository is `IS117007-portfolio`; `IS117001-portfolio` was not found. Only [#11](https://github.com/Jovandon9/IS117007-portfolio/issues/11) and [#12](https://github.com/Jovandon9/IS117007-portfolio/issues/12) were open at inspection.
+
+- **Fix:** corrected the stale statement that #1–#9 remain open. Preserve the distinction between GitHub closure and a documented reviewer retry.
+- **Fix:** record AI Career Atlas as the confirmed featured group project, with the Career Launch Lab service kept as a separate proposal.
+- **Verify:** a clean install, production build and all six existing tests passed. The Quora source still displays evaluation and failure-investigation responsibilities and an application route. The small baseline remains a proposed exercise; no results are invented.
+- **Await reviewer:** #11 needs Chase’s source-to-decision and narrow-screen retry. #12 needs Chase’s contribution/direction response. These are independent observations the assistant cannot supply. Keep both open and request retry with this change.
+
+Final course submission remains on hold. If the reviewer is unavailable, Jovan should contact Professor Williams with these issue links; no instructor contact is claimed.
+
+**Outgoing peer review:** [December 1 review of Chase’s Atlas](https://github.com/chaseac-cpu/ai-career-atlas/issues/1#issuecomment-7314118078). Browser checks covered directory filtering, empty results and reset; source counts matched 22 examples and 18 employers; the production build passed. The review flags the unresolved citation redirect and stale retry ledger. This is Codex-assisted review, not an unaided student test.

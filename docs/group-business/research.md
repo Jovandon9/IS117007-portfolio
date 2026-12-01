@@ -1,8 +1,12 @@
 # Group business — Research review 1
 
-**Record updated November 17, 2026.** Team: Jovan Fernandez ([Jovandon9](https://github.com/Jovandon9)) and Chase ([chaseac-cpu](https://github.com/chaseac-cpu)). Chase's full name is not supplied. This is a proposed group-business direction based on Chase's existing AI Career Atlas, as requested by Jovan; it is not a claim that both teammates approved it.
+**Record updated December 1, 2026.** Team: Jovan Fernandez ([Jovandon9](https://github.com/Jovandon9)) and Chase ([chaseac-cpu](https://github.com/chaseac-cpu)). Chase's full name is not supplied. This is a proposed group-business direction based on Chase's existing AI Career Atlas, as requested by Jovan; it is not a claim that both teammates approved it.
 
 **Working concept: AI Career Launch Lab.** A small career-learning service helping a student translate one AI job requirement into a bounded project and a review request. Working name, audience and offer are hypotheses. This is Research, not a finished service or an operating business.
+
+## Confirmed portfolio scope — December 1
+
+Jovan confirmed **AI Career Atlas** as the featured group project. [The live Atlas](/) and [group case study](/portfolio/group) describe the existing career-research site. The Career Launch Lab business workflow below is a separate proposed extension, not a replacement project or a completed service. Jovan describes his role as guiding AI through archetype/theme choices and narrowing requirements. Chase’s independent group contribution and approval still need his response in [#12](https://github.com/Jovandon9/IS117007-portfolio/issues/12).
 
 ## Project links and scope
 
@@ -113,5 +117,5 @@ Codex inspected sources, drafted comparisons/personas/alternatives, calculated s
 
 ## Portfolio Build A/B
 
-[Open Build A/B](/build-ab) for both live layouts, case studies, résumé draft, repository/setup, check results and the layout decision. Personal details and peer review remain pending.
+[Open Build A/B](/build-ab) for both live layouts, case studies, résumé draft, repository/setup, check results and the layout decision. The résumé and profile links are supplied; peer review and detailed team attribution remain pending. Final submission is on hold.
 
