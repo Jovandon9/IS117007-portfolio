@@ -23,7 +23,7 @@ const projects = [
       <aside class="portfolio-profile" aria-label="Profile and code">
         <p class="portfolio-kicker">PROFILE / SOURCE</p>
         <h2>Meet the work.</h2>
-        <p>Two projects, documented decisions, and an honest account of AI assistance.</p>
+        <p>Project evidence, documented decisions, and an honest account of AI assistance.</p>
         <a href="https://github.com/Jovandon9">GitHub profile ↗</a>
         <a href="https://www.linkedin.com/in/jovan-fernandez-67246a300/">LinkedIn profile ↗</a>
         <a href="https://github.com/Jovandon9/IS117007-portfolio">Portfolio repository ↗</a>

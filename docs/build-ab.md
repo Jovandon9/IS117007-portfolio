@@ -42,7 +42,7 @@ The existing GitHub Actions workflow builds and tests before deploying Pages. Vi
 
 ## Same checks in both layouts
 
-Assistant results will be recorded after verification. These do not replace classmate testing.
+Assistant checks on December 1, 2026: production build and all six existing tests passed, including rendered local links, anchors and assets. Both live layouts rendered in the browser. In each layout, the T-shirt case study, group draft and résumé links were clicked and opened the expected page. Both exposed the supplied GitHub and LinkedIn links and repository destinations. GitHub profile and repository HTTP checks returned 200. LinkedIn opened a sign-in wall, so profile contents could not be inspected. The screenshot review covered the browser’s current approximately 700px-wide view; full mobile/desktop and keyboard testing remain pending. These are assistant checks, not classmate observations or peer acceptance.
 
 | Task, without coaching | A peer result | B peer result |
 | --- | --- | --- |
