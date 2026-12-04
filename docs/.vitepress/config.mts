@@ -20,11 +20,14 @@ export default defineConfig({
     nav: [
       { text: 'Portfolio', link: '/portfolio/a' },
       { text: 'Build / Improve record', link: '/build-ab' },
-      { text: 'Internships & entry-level jobs', link: '/guide/remote-jobs' },
-      { text: 'Explore roles', link: '/roles/', activeMatch: '/roles/' },
-      { text: 'Skill roadmap', link: '/guide/skills-roadmap' },
-      { text: 'Research guide', link: '/guide/getting-started' },
-      { text: 'Group research', link: '/group-business/research' }
+      { text: 'Career research', items: [
+        { text: 'AI Career Atlas', link: '/' },
+        { text: 'Internships & entry-level jobs', link: '/guide/remote-jobs' },
+        { text: 'Explore roles', link: '/roles/' },
+        { text: 'Skill roadmap', link: '/guide/skills-roadmap' },
+        { text: 'Research guide', link: '/guide/getting-started' },
+        { text: 'Earlier group proposal', link: '/group-business/research' }
+      ]}
     ],
     sidebar: {
       '/roles/': [
