@@ -2,13 +2,13 @@
 
 > Archive note — December 4, 2026: this earlier proposal is retained as decision history. The group's actual shared project is [Campus Marketplace](https://github.com/vvm3-IT/campus-marketplace); see the current [group case study](/portfolio/group). This proposal is not a completed group business.
 
-**Record updated December 1, 2026.** Team: Jovan Fernandez ([Jovandon9](https://github.com/Jovandon9)) and Chase ([chaseac-cpu](https://github.com/chaseac-cpu)). Chase's full name is not supplied. This is a proposed group-business direction based on Chase's existing AI Career Atlas, as requested by Jovan; it is not a claim that both teammates approved it.
+**Archive reviewed December 4, 2026.** This proposal drew on Chase Carty's ([chaseac-cpu](https://github.com/chaseac-cpu)) AI Career Atlas at the request of Jovan Fernandez ([Jovandon9](https://github.com/Jovandon9)). The proposal was brought forward for teammate review.
 
 **Working concept: AI Career Launch Lab.** A small career-learning service helping a student translate one AI job requirement into a bounded project and a review request. Working name, audience and offer are hypotheses. This is Research, not a finished service or an operating business.
 
-## Confirmed portfolio scope — December 1
+## Earlier portfolio scope — December 1
 
-Jovan confirmed **AI Career Atlas** as the featured group project. [The live Atlas](/) and [group case study](/portfolio/group) describe the existing career-research site. The Career Launch Lab business workflow below is a separate proposed extension, not a replacement project or a completed service. Jovan describes his role as guiding AI through archetype/theme choices and narrowing requirements. Chase’s independent group contribution and approval still need his response in [#12](https://github.com/Jovandon9/IS117007-portfolio/issues/12).
+On December 1, Jovan selected **AI Career Atlas** as the featured project for this proposal and described his role as guiding AI through archetype and theme choices and narrowing requirements. The December 4 portfolio update features [Campus Marketplace](/portfolio/group) as the shared project and keeps the [Atlas](/guide/getting-started) available as career research. The Career Launch Lab inquiry workflow below remains an archived proposal.
 
 ## Project links and scope
 
@@ -86,7 +86,7 @@ Use cited evidence and labeled limits for credibility. No fabricated testimonial
 
 | Evidence / interpretation | Proposed feature or decision | Planned observable check — not performed |
 | --- | --- | --- |
-| roadmap.sh separates a role and project route; Atlas already links skills and portfolio responses | One role-to-project path with a visible source and editorial label | A peer opens a source, names the observed requirement, then identifies the proposed deliverable and one check without coaching. |
+| roadmap.sh links a role overview to a separate Projects route; Atlas already links skills and portfolio responses | One role-to-project path with a visible source and editorial label | A peer finds the Projects route from the role overview, then identifies the proposed deliverable and one check without coaching. |
 | fast.ai identifies coding prerequisites and a clear starting lesson | Prerequisites and minimum first deliverable before extensions | A peer can tell whether they meet the prerequisites and state what the smallest finished artifact contains. |
 | Google offers modular learning and a prerequisite route | Show a fundamentals route and optional experienced route | Try a beginner and experienced scenario; neither hides the complete brief or invents eligibility. |
 | Atlas worksheet distinguishes measurements from illustrations | Blank results template and explicit pass/refusal rules | A reviewer can distinguish a planned measure, illustrative row and actual recorded result. |
@@ -97,15 +97,17 @@ Use cited evidence and labeled limits for credibility. No fabricated testimonial
 | Member | Evidence currently available | Proposed next work; not claimed complete |
 | --- | --- | --- |
 | Jovan Fernandez / Jovandon9 | Confirmed that the shared research record lives in his repository and that Chase's Atlas supplies the reference for the business concept. His GitHub account contains the four detailed outgoing portfolio feedback issues and November 17 Codex-assisted retries. This record is AI-drafted on his request. | Review/correct the business choice and source interpretations; design brief selection; implement one meaningful workflow part; test Chase's work. |
-| Chase / chaseac-cpu | Existing Atlas source project and issue responses documenting accepted changes. These pre-existing contributions provide source context; they are not automatically group-business work. | Add full name and independently review the business direction; check the comparison/personas; design inquiry/receipt; implement another meaningful part; test Jovan's work. |
+| Chase Carty / chaseac-cpu | Supplied the Atlas reference project and [documented nine career-site feedback issues](https://github.com/Jovandon9/IS117007-portfolio/issues/12#issuecomment-7392058931). [Merged PR #10](https://github.com/Jovandon9/IS117007-portfolio/pull/10) tracks their implementation. | Review the comparison and personas. The inquiry receipt, implementation and cross-testing were proposed responsibilities. |
 
 Both members should do design, development and QA with comparable effort. Proposed split: Jovan owns brief selection/validation; Chase owns receipt/storage/retrieval; each reviews the other's design and tests success, invalid input and a narrow screen. Adjust after estimates; neither member is assigned only proofreading or slides.
 
-Chase's agreement, group-specific research/decision contribution, cross-review and observed tests remain pending. Do not record those as completed until linked commits/comments exist.
+Chase's documented feedback covers the career site. His review of the archived business direction, comparator trace and retry remain pending.
 
 ## Review status, AI assistance and checkpoint note
 
-[Group review and decision thread #12](https://github.com/Jovandon9/IS117007-portfolio/issues/12) records the request for team confirmation, source tracing and contribution evidence. No reply has been received during preparation.
+[Group review and decision thread #12](https://github.com/Jovandon9/IS117007-portfolio/issues/12) records Jovan's earlier scope decision and Chase's career-site contribution. It also asks for a source trace and review of the archived proposal.
+
+On December 4, Codex checked the proposed roadmap.sh trace. The source connects an AI Engineer role overview to a separate Projects route. This supports trying a visible role-to-project path. A reviewer would open the linked source, identify the evidence, and name the proposed deliverable and one check. The source describes role guidance, so for this row the reviewer should look for a navigation choice rather than an employer requirement. The personas and proposed workload split still need teammate feedback.
 
 **Observed:** three comparator pages were readable; current repository documents were inspected; the structured 22-record Atlas sample counted 7 internships, 7 entry-level, 4 mid-level and 4 senior records. Those counts describe its sample only. One Atlas Anthropic source redirected during the portfolio retry; historical source dates do not establish current availability.
 
@@ -113,7 +115,7 @@ Chase's agreement, group-specific research/decision contribution, cross-review a
 
 Codex inspected sources, drafted comparisons/personas/alternatives, calculated sample counts and prepared documentation. Personas and proposed decisions are AI-assisted hypotheses. Jovan and Chase remain responsible for accuracy, their own contribution statements and explaining the choices.
 
-**Short change/open-issue note:** Research proposal prepared from three inspected reference sites and Chase's Atlas. Proposed audience and position selected for team review. The record location and Atlas reference are confirmed by Jovan. Chase's contribution/approval, actual peer feedback, any resulting change and reviewer retry remain open. This GitHub record does not submit coursework to Canvas.
+**Review status:** Chase's contribution to the Atlas is recorded above. The archived proposal's teammate review and retry remain open. The current Campus Marketplace work has its own [case study](/portfolio/group).
 
 [Assignment](https://njit.instructure.com/courses/70711/assignments/769114) · [Group requirements](https://kaw393939.github.io/is117-demo-days/projects/group-project) · [Research process](https://kaw393939.github.io/is117-demo-days/process/research-to-features#research-review).
 
