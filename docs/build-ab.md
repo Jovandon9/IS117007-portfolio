@@ -4,11 +4,11 @@ Same portfolio, two layouts, one evolving record. **Updated December 4, 2026.**
 
 ## Live portfolio
 
-- [Working layout A — project grid](/portfolio/a): both projects together, direct profile/repository links.
-- [Alternate layout B — case-study sequence](/portfolio/b): the same shared content in a sequential layout.
+- [Alternate layout A — project grid](/portfolio/a): both projects together, direct profile/repository links.
+- [Selected layout B — case-study sequence](/portfolio/b): Jovan's chosen layout, with room for each project and readable content.
 - [T-shirt case study](/portfolio/tshirt) · [Group case study](/portfolio/group) · [Résumé draft](/portfolio/resume).
 
-The public career focus is software development, based on the existing résumé. Jovan's exact target role is awaiting confirmation; no AI/ML professional qualification is claimed.
+**Confirmed target role: civil engineer.** Jovan supplied this direction on December 4, 2026. The introduction says aspiring civil engineer and retains his current IT-student background. Existing projects are IT coursework; they are not relabeled as civil-engineering projects or evidence of engineering credentials.
 
 ## Required destinations
 
@@ -29,7 +29,9 @@ The public career focus is software development, based on the existing résumé.
 
 ### Layout decision
 
-Use **A as the working published layout for this improvement**. Codex selected it because both projects appear together on wide screens and share direct contribution/source links. B remains available at the same URL for comparison. This is a reversible implementation decision, not Jovan's recorded preference or a measured classmate result. Jovan can confirm or revise the choice with his reason after the walkthrough.
+**Jovan selected B on December 4, 2026.** His reason: it gives projects enough space and is well formatted, easy to read and easy to access. The main Portfolio navigation now opens B. A remains available for comparison.
+
+The earlier assistant-selected working layout was A. Jovan's later B choice supersedes that implementation default. His reason is an owner design decision, not a classmate usability result. More personal background and a preferred civil-engineering area have been requested before adding a specialized introduction or visual theme.
 
 ### Audit → decision → change
 
@@ -43,7 +45,7 @@ These findings came from the assistant's December 4 audit, not a classmate inter
 | Build table said LinkedIn was missing although the component linked it | Fix: link both actual profiles and label a sign-in barrier accurately | Avoid reporting an access restriction as a missing profile |
 | Required code destinations took separate discovery steps | Fix: expose all three repository links together in both layout variants | Enables the assignment's findability task without coaching |
 | Desktop navigation clipped at 1280px during assistant inspection | Fix: group retained Atlas links under Career research while keeping Portfolio and Build / Improve record visible | Required portfolio destinations remain easier to reach |
-| No confirmed exact target role or completed peer retry was found | Investigate: ask Jovan for the role; request uncoached review and repeat task in #13 | Do not invent learner goals or peer outcomes |
+| Target role and layout needed owner confirmation | Jovan confirmed civil engineer and chose B with his reason on December 4; update personal introduction and default navigation | Public identity reflects Jovan's stated direction; classmate retry remains pending |
 
 The same case-study URLs remain in use. Update the group case study at this link when implementation and team verification actually finish.
 

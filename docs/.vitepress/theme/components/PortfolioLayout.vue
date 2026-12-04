@@ -11,8 +11,8 @@ const projects = [
   <div class="portfolio-layout" :class="`portfolio-${variant}`">
     <header class="portfolio-intro">
       <p class="portfolio-kicker">JOVAN FERNANDEZ / SELECTED COURSE WORK · LAYOUT {{ variant.toUpperCase() }}</p>
-      <h1>Small projects.<br>Visible decisions.</h1>
-      <p class="portfolio-lead">IT student focused on software development. Explore two web projects, my documented contribution, and the work still in progress.</p>
+      <h1>Jovan Fernandez.<br>Aspiring civil engineer.</h1>
+      <p class="portfolio-lead">I’m an IT student working toward a career in civil engineering. These course projects show how I approach research, clarify requirements, and document decisions.</p>
       <nav aria-label="Portfolio shortcuts" class="portfolio-actions">
         <a href="#projects">Explore projects</a>
         <a :href="withBase('/portfolio/resume')">Résumé draft</a>

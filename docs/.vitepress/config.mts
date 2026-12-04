@@ -2,23 +2,23 @@ import { defineConfig } from 'vitepress'
 
 export default defineConfig({
   lang: 'en-US',
-  title: 'AI Career Atlas',
-  description: 'Explore emerging AI careers, compare responsibilities, and build evidence of your skills.',
+  title: 'Jovan Fernandez',
+  description: 'Jovan Fernandez — aspiring civil engineer, IT student, and a portfolio of documented course projects.',
   base: '/IS117007-portfolio/',
   cleanUrls: true,
   lastUpdated: true,
   head: [
     ['link', { rel: 'icon', type: 'image/svg+xml', href: '/IS117007-portfolio/favicon.svg' }],
     ['meta', { name: 'theme-color', content: '#142e3b' }],
-    ['meta', { property: 'og:title', content: 'AI Career Atlas' }],
-    ['meta', { property: 'og:description', content: 'A field guide to the people building, deploying, and evaluating AI.' }]
+    ['meta', { property: 'og:title', content: 'Jovan Fernandez — Portfolio' }],
+    ['meta', { property: 'og:description', content: 'Aspiring civil engineer. Explore my coursework, contributions and project decisions.' }]
   ],
   sitemap: { hostname: 'https://jovandon9.github.io/IS117007-portfolio/' },
   themeConfig: {
     logo: '/favicon.svg',
-    siteTitle: 'AI Career Atlas',
+    siteTitle: 'Jovan Fernandez',
     nav: [
-      { text: 'Portfolio', link: '/portfolio/a' },
+      { text: 'Portfolio', link: '/portfolio/b' },
       { text: 'Build / Improve record', link: '/build-ab' },
       { text: 'Career research', items: [
         { text: 'AI Career Atlas', link: '/' },
@@ -60,8 +60,8 @@ export default defineConfig({
     search: { provider: 'local' },
     outline: { level: [2, 3] },
     footer: {
-      message: 'An independent career research project. Role titles and requirements vary by employer.',
-      copyright: 'AI Career Atlas · Built with VitePress'
+      message: 'Coursework portfolio · Career research is educational and independently prepared.',
+      copyright: 'Jovan Fernandez · Built with VitePress'
     },
     editLink: {
       pattern: 'https://github.com/Jovandon9/IS117007-portfolio/edit/main/docs/:path',

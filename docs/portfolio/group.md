@@ -40,4 +40,4 @@ A closed task/review ticket alone does not demonstrate a feedback-response-retry
 
 The portfolio previously featured AI Career Atlas and the AI Career Launch Lab proposal as the group project. That earlier material remains in the [research archive](/group-business/research); the actual shared Campus Marketplace contribution is now linked here. The Atlas remains this repository's career-research resource, not a substitute for the group repository.
 
-[Selected layout A](/portfolio/a) · [Alternate B](/portfolio/b) · [Improve record](/build-ab#improve)
+[Selected layout B](/portfolio/b) · [Alternate A](/portfolio/a) · [Improve record](/build-ab#improve)
