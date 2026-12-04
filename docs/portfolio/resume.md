@@ -1,6 +1,6 @@
 # Jovan Fernandez — résumé draft
 
-IT student pursuing a career direction toward civil engineering, confirmed December 4, 2026. Current coursework and experience include software development and technical project coordination. This résumé does not claim a civil-engineering degree, license or engineering project experience.
+IT student pursuing a career direction toward civil engineering, confirmed December 4, 2026. Interested in designing realistic AI evaluation tasks, analyzing mistakes and improving AI's usefulness for tedious engineering work. Motivated by the design, construction and maintenance of everyday infrastructure. Current coursework and experience include software development and technical project coordination. This résumé does not claim a civil-engineering degree, license or engineering project experience.
 
 [LinkedIn](https://www.linkedin.com/in/jovan-fernandez-67246a300/) · [GitHub](https://github.com/Jovandon9) · [Portfolio source](https://github.com/Jovandon9/IS117007-portfolio)
 

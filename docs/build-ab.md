@@ -31,7 +31,7 @@ Same portfolio, two layouts, one evolving record. **Updated December 4, 2026.**
 
 **Jovan selected B on December 4, 2026.** His reason: it gives projects enough space and is well formatted, easy to read and easy to access. The main Portfolio navigation now opens B. A remains available for comparison.
 
-The earlier assistant-selected working layout was A. Jovan's later B choice supersedes that implementation default. His reason is an owner design decision, not a classmate usability result. More personal background and a preferred civil-engineering area have been requested before adding a specialized introduction or visual theme.
+The earlier assistant-selected working layout was A. Jovan's later B choice supersedes that implementation default. His reason is an owner design decision, not a classmate usability result. Jovan subsequently explained his interest in designing challenging, realistic engineering tasks for AI, learning from its mistakes, and making it more useful for tedious work while contributing to everyday infrastructure. The introduction now presents that motivation as a future direction; existing IT coursework is not relabeled as civil-engineering or AI-evaluation experience. No narrower engineering specialty has been selected.
 
 ### Audit → decision → change
 
