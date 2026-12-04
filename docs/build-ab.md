@@ -51,7 +51,7 @@ The same case-study URLs remain in use. Update the group case study at this link
 
 ### Classmate walkthrough and retry — not yet performed
 
-Give a classmate only the portfolio link. Ask them to name the target role and find both case studies, Jovan's contribution, résumé, both profiles and all three repositories. Do not point to controls. Record what they clicked, what they could not find, where they hesitated and what they thought the claims meant. Then swap roles and record Jovan's actual review of their portfolio.
+Give a classmate only the [selected portfolio link](/portfolio/b). Ask them to name the target role and find both case studies, Jovan's contribution, résumé, both profiles and all three repositories. Do not point to controls. Record what they clicked, what they could not find, where they hesitated and what they thought the claims meant. Then swap roles and record Jovan's actual review of their portfolio.
 
 | Evidence needed | Initial task | Repeat after feedback-driven change |
 | --- | --- | --- |
