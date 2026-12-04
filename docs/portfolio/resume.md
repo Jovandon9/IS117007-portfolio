@@ -9,7 +9,7 @@ Draft adapted from Jovan’s supplied 2026 résumé. Dates and credentials are s
 ## Education
 
 **New Jersey Institute of Technology — Information Technology**  
-September 2024–present · GPA 3.7
+September 2024–present as stated in the supplied 2026 résumé · GPA 3.7 (self-reported; not independently reverified December 4)
 
 **Union County College — Associate’s Degree in Computer Science**  
 September 2021–May 2024 · GPA 3.5  
@@ -25,7 +25,7 @@ The source also labels the program Computer Systems Technology; confirm the offi
 ## Experience
 
 **UPS — Logistics Associate**, Lyndhurst, NJ  
-September 2021–present, as listed in the supplied résumé.
+September 2021–present, as listed in the supplied résumé; current employment status was not independently reverified December 4.
 
 - Load, unload and sort packages by destination and route.
 - Maintain an organized work area and follow safety procedures.
@@ -39,11 +39,11 @@ Guided AI by choosing archetypes and themes and narrowing project requirements. 
 
 [Case study](/portfolio/tshirt) · [Code](https://github.com/Jovandon9/is117-brand-studio)
 
-### AI Career Atlas — group project, in progress
+### Campus Marketplace — group project, in progress
 
-Helped guide AI through project direction and requirements. The live VitePress guide includes emerging AI role profiles, job examples and roadmap tools. Detailed teammate contributions remain to be recorded.
+With Codex assistance, inspected pickup-coordination evidence, revised D3 and the fictional buyer persona P1, and committed documentation under Jovandon9. Resolved the team-tracker merge conflict while preserving contribution records. Pickup/status implementation and product QA remain planned.
 
-[Group case study](/portfolio/group) · [Live Atlas](/) · [Code](https://github.com/Jovandon9/IS117007-portfolio)
+[Group case study](/portfolio/group) · [My contribution](https://github.com/vvm3-IT/campus-marketplace/blob/main/docs/jovan.md) · [Shared repository](https://github.com/vvm3-IT/campus-marketplace)
 
 ### Queuing Theory Program
 

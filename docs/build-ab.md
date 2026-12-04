@@ -1,35 +1,77 @@
-# Build A/B
+# Build A/B and Improve
 
-Two presentations of the same work: Iced-T and AI Career Atlas. One record for live layouts, source, checks and the decision.
+Same portfolio, two layouts, one evolving record. **Updated December 4, 2026.**
 
-**Draft build: final submission on hold at Jovan’s request; independent peer review pending.** December 1, 2026.
+## Live portfolio
 
-## Both live versions
+- [Working layout A — project grid](/portfolio/a): both projects together, direct profile/repository links.
+- [Alternate layout B — case-study sequence](/portfolio/b): the same shared content in a sequential layout.
+- [T-shirt case study](/portfolio/tshirt) · [Group case study](/portfolio/group) · [Résumé draft](/portfolio/resume).
 
-- [Layout A — project grid](/portfolio/a): compact cards and a profile rail.
-- [Layout B — case-study sequence](/portfolio/b): warmer typography and sequential stories.
+The public career focus is software development, based on the existing résumé. Jovan's exact target role is awaiting confirmation; no AI/ML professional qualification is claimed.
 
-Both use the same content, links and résumé draft. Classmates can open these public GitHub Pages links on their own machine without installing software or signing into GitHub.
+## Required destinations
 
-## Projects, profiles and source
-
-| Item | Current version | Source |
+| Item | Destination | Accuracy boundary |
 | --- | --- | --- |
-| T-shirt | [Case study](/portfolio/tshirt) | [T-shirt repository](https://github.com/Jovandon9/is117-brand-studio) |
-| Group | [AI Career Atlas case study](/portfolio/group), [live Atlas](/) | [Group/portfolio repository](https://github.com/Jovandon9/IS117007-portfolio) |
-| Portfolio | [A](/portfolio/a), [B](/portfolio/b) | [Portfolio repository](https://github.com/Jovandon9/IS117007-portfolio) |
-| Résumé | [Résumé draft](/portfolio/resume) | Based on the supplied 2026 résumé; final review pending |
-| Profiles | [Real GitHub profile](https://github.com/Jovandon9) | [Real LinkedIn profile](https://www.linkedin.com/in/jovan-fernandez-67246a300/) |
+| T-shirt | [Iced-T case study](/portfolio/tshirt) · [Store A](https://jovandon9.github.io/is117-brand-studio/shop-a.html) · [Store B](https://jovandon9.github.io/is117-brand-studio/shop-b.html) | Demo orders only; no real payment or delivery |
+| Group | [Campus Marketplace case study](/portfolio/group) · [Shared record](https://vvm3-it.github.io/campus-marketplace/) | Research published; product still in progress |
+| My group contribution | [Pickup research](https://github.com/vvm3-IT/campus-marketplace/blob/main/docs/jovan.md) · [My commit](https://github.com/vvm3-IT/campus-marketplace/commit/7c4d24ed60a38119360456564078a29a9b5ff6ce) | AI-assisted research/D3/P1; later implementation not claimed |
+| Résumé | [Public résumé draft](/portfolio/resume) | Self-reported source dates, education and credentials await owner confirmation |
+| Profiles | [GitHub](https://github.com/Jovandon9) · [LinkedIn](https://www.linkedin.com/in/jovan-fernandez-67246a300/) | LinkedIn may require sign-in; that is not a missing link |
+| T-shirt code | [Jovandon9/is117-brand-studio](https://github.com/Jovandon9/is117-brand-studio) | Separate project repository |
+| Group code | [vvm3-IT/campus-marketplace](https://github.com/vvm3-IT/campus-marketplace) | Shared team repository |
+| Portfolio code | [Jovandon9/IS117007-portfolio](https://github.com/Jovandon9/IS117007-portfolio) | This portfolio and retained Atlas research |
 
-## Authorship and status
+## Improve
 
-Codex drafted the case studies, résumé outline and both layouts, and implemented their shared Vue component and styling. Existing project records support the attributed decisions. Jovan confirmed that he guided AI by choosing archetypes and themes and narrowing requirements. This credits design direction and requirements refinement, not independent coding. His supplied résumé informs the public draft.
+**Review 4 status:** technical accuracy/discovery improvements prepared; actual classmate walkthrough, feedback-driven revision/retry and reciprocal review still pending. [Issue #13](https://github.com/Jovandon9/IS117007-portfolio/issues/13) records the audit, decisions and review request.
 
-Finished here: two layouts, shared case studies, source links, résumé outline and comparison record. Pending: final résumé review, further group contribution details, peer observations and Jovan’s choice. Final submission is on hold. Jovan confirmed AI Career Atlas as the group project. The Atlas is live; the Career Launch Lab business workflow in the research record remains a separate proposal. Career reflection stays private in Canvas and is not included here.
+### Layout decision
+
+Use **A as the working published layout for this improvement**. Codex selected it because both projects appear together on wide screens and share direct contribution/source links. B remains available at the same URL for comparison. This is a reversible implementation decision, not Jovan's recorded preference or a measured classmate result. Jovan can confirm or revise the choice with his reason after the walkthrough.
+
+### Audit → decision → change
+
+These findings came from the assistant's December 4 audit, not a classmate interview.
+
+| Finding | Decision and resulting change | Why it matters |
+| --- | --- | --- |
+| Group card/case study showed the earlier Atlas proposal and reused the portfolio repository as group code | Fix: feature the actual shared Campus Marketplace record and distinct group repository; preserve the old proposal as an archive | A reader can distinguish the individual career guide from the documented team project |
+| The group contribution lacked direct source evidence | Fix: name my D3/P1 pickup work and tracker integration; link my account's commits and task discussion | Repository ownership does not establish who did which work |
+| T-shirt case study said checkout was outside scope | Fix: distinguish the original temporary bag from the published BUILD-002 browser-local demo orders and link current CI/live checks | Claims match the implemented scope and date |
+| Build table said LinkedIn was missing although the component linked it | Fix: link both actual profiles and label a sign-in barrier accurately | Avoid reporting an access restriction as a missing profile |
+| Required code destinations took separate discovery steps | Fix: expose all three repository links together in both layout variants | Enables the assignment's findability task without coaching |
+| No confirmed exact target role or completed peer retry was found | Investigate: ask Jovan for the role; request uncoached review and repeat task in #13 | Do not invent learner goals or peer outcomes |
+
+The same case-study URLs remain in use. Update the group case study at this link when implementation and team verification actually finish.
+
+### Classmate walkthrough and retry — not yet performed
+
+Give a classmate only the portfolio link. Ask them to name the target role and find both case studies, Jovan's contribution, résumé, both profiles and all three repositories. Do not point to controls. Record what they clicked, what they could not find, where they hesitated and what they thought the claims meant. Then swap roles and record Jovan's actual review of their portfolio.
+
+| Evidence needed | Initial task | Repeat after feedback-driven change |
+| --- | --- | --- |
+| Reviewer, date and device/browser | Pending | Pending |
+| Named target role | Pending | Pending |
+| Both case studies and Jovan's contribution found | Pending | Pending |
+| Résumé, GitHub and LinkedIn found | Pending | Pending |
+| All three distinct repositories found | Pending | Pending |
+| Hesitation / misunderstanding / result | Pending | Pending |
+| Linked feedback and resulting change | Awaiting actual feedback in #13 | Pending |
+| Reciprocal review of classmate portfolio | Pending | Pending |
+
+A valid next step is feedback → Jovan's fix/investigate/defer/decline decision with reason → issue-linked commit → observed check → classmate retry. Do not close #13 just because the assistant checked links. No instructor message or class participation is claimed.
+
+## Verification and claims
+
+Historical December 1 record: the production build and six automated checks passed; the assistant inspected both layouts and opened case-study/résumé links. This did not establish peer acceptance. The earlier group-project selection is superseded by the current documented Campus Marketplace attribution.
+
+December 4: clean dependency installation, production build and all six tests passed locally, including rendered local links/anchors/assets. The link checker recognizes only the three explicit T-shirt Pages destinations as sibling-site pages; other local path/anchor checks remain enabled. Browser preview on localhost timed out, so no local visual pass is claimed. Production deployment and live browser results will be recorded in #13 when observed. An inaccessible external profile is reported as unverified rather than passed. Résumé dates and credentials remain source-attributed; no employer verification is implied.
 
 ## Repository and setup
 
-Use Node 24 and the [repository README](https://github.com/Jovandon9/IS117007-portfolio#readme):
+[Portfolio repository and README](https://github.com/Jovandon9/IS117007-portfolio). Use Node 24:
 
 ```sh
 npm ci
@@ -38,29 +80,10 @@ npm test
 npm run docs:preview
 ```
 
-The existing GitHub Actions workflow builds and tests before deploying Pages. VitePress uses base `/IS117007-portfolio/`. A shared component keeps both versions’ content aligned.
+VitePress uses base `/IS117007-portfolio/`; both layouts share one Vue component. GitHub Actions builds/tests before publication.
 
-## Same checks in both layouts
+## Authorship and status
 
-Assistant checks on December 1, 2026: production build and all six existing tests passed, including rendered local links, anchors and assets. Both live layouts rendered in the browser. In each layout, the T-shirt case study, group case-study and résumé links were clicked and opened the expected page. Both exposed the supplied GitHub and LinkedIn links and repository destinations. GitHub profile and repository HTTP checks returned 200. LinkedIn opened a sign-in wall, so profile contents could not be inspected. The screenshot review covered the browser’s current approximately 700px-wide view; full mobile/desktop and keyboard testing remain pending. These are assistant checks, not classmate observations or peer acceptance.
+Codex drafted and implemented these accuracy and discoverability changes using existing repository evidence. Jovan's documented design-direction/requirements statement is retained; independent coding or new personal explanations are not invented. **The full career reflection remains private in Canvas and is not copied here.** Final Canvas submission has not been performed.
 
-| Task, without coaching | A peer result | B peer result |
-| --- | --- | --- |
-| Find T-shirt project and its code | Pending | Pending |
-| Find group project and finished/planned work | Pending | Pending |
-| Explain Jovan’s part and AI assistance | Pending peer test | Pending attribution confirmation and test |
-| Find résumé | Pending peer test | Pending; incomplete draft |
-| Open GitHub and LinkedIn | Pending peer test | Pending; LinkedIn missing |
-| Open T-shirt, group and portfolio code | Pending | Pending |
-
-Give the reviewer only a layout link and these tasks. Record clicks, failures, confusing labels, browser/device and elapsed time. Repeat in the other layout; alternate starting order across reviewers. Do not coach or invent observations.
-
-## Choice of version
-
-**Assistant recommendation: A, provisionally.** Seeing both projects together on a wide screen supports comparison and discovery. B gives stories more space but requires more scrolling. This is a hypothesis, not a measured result. Jovan’s final choice and reason await the peer check.
-
-## Feedback decisions and retry
-
-[Earlier decisions](/guide/issue-changes) and [PR #10](https://github.com/Jovandon9/IS117007-portfolio/pull/10) preserve existing work. [Research review #11](https://github.com/Jovandon9/IS117007-portfolio/issues/11) had no comments at the December 1 check. [Group review #12](https://github.com/Jovandon9/IS117007-portfolio/issues/12) awaits teammate review. No peer acceptance is claimed.
-
-Jovan decides **fix, investigate, save for later or decline**, with a reason. Record issue, decision, linked commit/PR, actual check and reviewer retry. Request retry before closing. When waiting, record the request and contact Professor Williams. No new reviewer or instructor message has been sent for this build.
+[Earlier website decisions](/guide/issue-changes) · [Research review #11](https://github.com/Jovandon9/IS117007-portfolio/issues/11) · [Archived proposal review #12](https://github.com/Jovandon9/IS117007-portfolio/issues/12).

@@ -18,7 +18,8 @@ export default defineConfig({
     logo: '/favicon.svg',
     siteTitle: 'AI Career Atlas',
     nav: [
-      { text: 'Build A/B', link: '/build-ab' },
+      { text: 'Portfolio', link: '/portfolio/a' },
+      { text: 'Build / Improve record', link: '/build-ab' },
       { text: 'Internships & entry-level jobs', link: '/guide/remote-jobs' },
       { text: 'Explore roles', link: '/roles/', activeMatch: '/roles/' },
       { text: 'Skill roadmap', link: '/guide/skills-roadmap' },

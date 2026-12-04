@@ -3,7 +3,7 @@ import { withBase } from 'vitepress'
 defineProps<{ variant: 'a' | 'b' }>()
 const projects = [
   { id: '01', title: 'Iced-T', category: 'Brand design · T-shirt storefront', status: 'Implemented demo', description: 'A restrained storefront for a classic white tee. Audience, typography, and voluntary interactions support a confident brand.', role: 'I guided the AI by choosing archetypes and themes and narrowing the project requirements. The record also documents my audience and visual-direction choices.', href: '/portfolio/tshirt', code: 'https://github.com/Jovandon9/is117-brand-studio', detail: 'Read T-shirt case study' },
-  { id: '02', title: 'AI Career Atlas', category: 'Group project · AI career research', status: 'Live · In progress', description: 'A VitePress guide to emerging AI roles, student job examples and portfolio preparation. The current site is live; group review and further work continue.', role: 'I guided AI through themes and requirements. The shared record documents my repository and reference choices; teammate-specific contributions still need confirmation.', href: '/portfolio/group', code: 'https://github.com/Jovandon9/IS117007-portfolio', detail: 'Read group case study' }
+  { id: '02', title: 'Campus Marketplace', category: 'Group project · NJIT marketplace research', status: 'Research published · Product in progress', description: 'A shared research and decision record for a proposed campus marketplace. The documentation is published; the marketplace workflow is not implemented in the inspected repository.', role: 'I researched pickup coordination, revised decision D3 and the hypothetical buyer persona P1, and committed the documentation under Jovandon9. Pickup/status implementation and QA remain planned.', href: '/portfolio/group', code: 'https://github.com/vvm3-IT/campus-marketplace', detail: 'Read group case study' }
 ]
 </script>
 
@@ -12,22 +12,24 @@ const projects = [
     <header class="portfolio-intro">
       <p class="portfolio-kicker">JOVAN FERNANDEZ / SELECTED COURSE WORK · LAYOUT {{ variant.toUpperCase() }}</p>
       <h1>Small projects.<br>Visible decisions.</h1>
-      <p class="portfolio-lead">Brand design, web development, and AI career research—with the evidence and unfinished work in view.</p>
+      <p class="portfolio-lead">IT student focused on software development. Explore two web projects, my documented contribution, and the work still in progress.</p>
       <nav aria-label="Portfolio shortcuts" class="portfolio-actions">
         <a href="#projects">Explore projects</a>
         <a :href="withBase('/portfolio/resume')">Résumé draft</a>
-        <a :href="withBase('/build-ab')">Build A/B & checks</a>
+        <a :href="withBase('/build-ab#improve')">Improve record & review</a>
       </nav>
     </header>
     <div class="portfolio-body">
       <aside class="portfolio-profile" aria-label="Profile and code">
         <p class="portfolio-kicker">PROFILE / SOURCE</p>
-        <h2>Meet the work.</h2>
+        <h2>Profile & repositories</h2>
         <p>Project evidence, documented decisions, and an honest account of AI assistance.</p>
         <a href="https://github.com/Jovandon9">GitHub profile ↗</a>
         <a href="https://www.linkedin.com/in/jovan-fernandez-67246a300/">LinkedIn profile ↗</a>
         <a href="https://github.com/Jovandon9/IS117007-portfolio">Portfolio repository ↗</a>
-        <a :href="withBase('/portfolio/resume')">Open résumé draft →</a>
+        <a href="https://github.com/Jovandon9/is117-brand-studio">T-shirt repository</a>
+        <a href="https://github.com/vvm3-IT/campus-marketplace">Group repository</a>
+        <a :href="withBase('/portfolio/resume')">Open résumé draft</a>
       </aside>
       <section id="projects" class="portfolio-projects" aria-labelledby="projects-title">
         <h2 id="projects-title">Selected projects</h2>
@@ -46,7 +48,7 @@ const projects = [
         </div>
       </section>
     </div>
-    <footer class="portfolio-note">AI helped draft and implement this presentation. Jovan supplied his contribution statement and résumé. Final submission is on hold. <a :href="withBase('/build-ab#authorship-and-status')">See authorship and status.</a></footer>
+    <footer class="portfolio-note">AI helped draft and implement this presentation. Jovan supplied his contribution statement and résumé. Group product work and classmate review remain in progress. <a :href="withBase('/build-ab#authorship-and-status')">See authorship and status.</a></footer>
   </div>
 </template>
 

@@ -48,6 +48,13 @@ test('all rendered local links, anchors, and assets resolve under the Pages base
       if (/^(?:mailto:|tel:|data:|javascript:)/.test(href)) continue
       const url = new URL(href, page)
       if (url.origin !== origin) continue
+      // Published sibling projects share this GitHub Pages host but are not local portfolio files.
+      const siblingPages = new Set([
+        'https://jovandon9.github.io/is117-brand-studio/shop-a.html',
+        'https://jovandon9.github.io/is117-brand-studio/shop-b.html',
+        'https://jovandon9.github.io/is117-brand-studio/build-ab.html'
+      ])
+      if (/^https:\/\//.test(href) && siblingPages.has(url.href)) continue
       if (!url.pathname.startsWith(base)) { errors.push(`${relative}: outside Pages base: ${href}`); continue }
       const target = await resolveTarget(url)
       if (!target) { errors.push(`${relative}: missing target: ${href}`); continue }

@@ -1,4 +1,6 @@
-# Group business — Research review 1
+# Earlier AI career-service research proposal
+
+> Archive note — December 4, 2026: this earlier proposal is retained as decision history. The group's actual shared project is [Campus Marketplace](https://github.com/vvm3-IT/campus-marketplace); see the current [group case study](/portfolio/group). This proposal is not a completed group business.
 
 **Record updated December 1, 2026.** Team: Jovan Fernandez ([Jovandon9](https://github.com/Jovandon9)) and Chase ([chaseac-cpu](https://github.com/chaseac-cpu)). Chase's full name is not supplied. This is a proposed group-business direction based on Chase's existing AI Career Atlas, as requested by Jovan; it is not a claim that both teammates approved it.
 

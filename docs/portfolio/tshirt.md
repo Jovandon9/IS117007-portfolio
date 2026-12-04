@@ -1,8 +1,8 @@
 # Iced-T — T-shirt case study
 
-**Implemented demo.** Main includes merge `0677002` from PR #3. No orders or payments.
+**Published demo store with two layouts and browser-local fake orders.** Updated December 4, 2026. No real orders, payments or delivery.
 
-[T-shirt repository](https://github.com/Jovandon9/is117-brand-studio) · [Current storefront source](https://github.com/Jovandon9/is117-brand-studio/blob/main/public/index.html) · [Decision record](https://github.com/Jovandon9/is117-brand-studio/blob/main/SPEC.md)
+[Live A](https://jovandon9.github.io/is117-brand-studio/shop-a.html) · [Live B](https://jovandon9.github.io/is117-brand-studio/shop-b.html) · [Purchase checks](https://jovandon9.github.io/is117-brand-studio/build-ab.html) · [T-shirt repository](https://github.com/Jovandon9/is117-brand-studio) · [Current storefront source](https://github.com/Jovandon9/is117-brand-studio/blob/main/public/index.html) · [Decision record](https://github.com/Jovandon9/is117-brand-studio/blob/main/SPEC.md)
 
 ## Problem and direction
 
@@ -16,9 +16,11 @@ The repository records agent-assisted implementation and verification. Jovan con
 
 ## Finished and planned
 
-Implemented: storefront, size selector, demo bag, shared style guide, SVG wordmark, design explorations, optional styling tip and voluntary style-preference checkbox. Checkout is outside the demo. Brand story, fit guidance and richer bag behavior are possible future work, not completed features.
+Implemented: storefront, size selector, demo bag, shared style guide, SVG wordmark, design explorations, optional styling tip and voluntary style-preference checkbox. The later BUILD-002 slice adds size/quantity validation, calculated totals, fictional-name checkout, saved order references and local history shared by both layouts. This is browser-local simulation, not a backend or real commerce. Brand story and verified fit guidance remain possible future work. Classmate purchase comparison and Jovan's final store-layout choice are not documented as completed.
 
 ## Evidence
+
+[PR #5](https://github.com/Jovandon9/is117-brand-studio/pull/5) merged December 3; [production checks and deployment](https://github.com/Jovandon9/is117-brand-studio/actions/runs/47046817957) passed. Codex's live retry placed a size-M, quantity-2 fake order for $50.00 in both layouts and found each reference/total in history after reload. The [store Build A/B record](https://jovandon9.github.io/is117-brand-studio/build-ab.html) contains actual references and invalid-input recovery observations. These are assistant checks, not classmate usability results.
 
 The existing SPEC records formatting, 7 server tests and 10 Chromium/axe tests passing, plus learner observations. These are prior recorded checks, not fresh results from this update or proof of complete accessibility.
 
