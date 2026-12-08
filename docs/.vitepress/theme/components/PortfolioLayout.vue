@@ -2,8 +2,8 @@
 import { withBase } from 'vitepress'
 defineProps<{ variant: 'a' | 'b' }>()
 const projects = [
-  { id: '01', title: 'Iced-T', category: 'Brand design · T-shirt storefront', status: 'Implemented demo', description: 'A restrained storefront for a classic white tee. Audience, typography, and voluntary interactions support a confident brand.', role: 'I guided the AI by choosing archetypes and themes and narrowing the project requirements. The record also documents my audience and visual-direction choices.', href: '/portfolio/tshirt', code: 'https://github.com/Jovandon9/is117-brand-studio', detail: 'Read T-shirt case study' },
-  { id: '02', title: 'Campus Marketplace', category: 'Group project · NJIT marketplace research', status: 'Research published · Product in progress', description: 'A shared research and decision record for a proposed campus marketplace. The documentation is published; the marketplace workflow is not implemented in the inspected repository.', role: 'I researched pickup coordination, revised decision D3 and the hypothetical buyer persona P1, and committed the documentation under Jovandon9. Pickup/status implementation and QA remain planned.', href: '/portfolio/group', code: 'https://github.com/vvm3-IT/campus-marketplace', detail: 'Read group case study' }
+  { id: '01', title: 'Iced-T', category: 'Brand design · T-shirt storefront', status: 'Implemented demo', description: 'A restrained storefront for a classic white tee. Audience, typography, and voluntary interactions support a confident brand.', role: 'I guided the AI by choosing archetypes and themes and narrowing the project requirements. The record also documents my audience and visual-direction choices.', href: '/portfolio/tshirt', website: 'https://jovandon9.github.io/is117-brand-studio/', code: 'https://github.com/Jovandon9/is117-brand-studio', detail: 'Read T-shirt case study' },
+  { id: '02', title: 'Campus Marketplace', category: 'Group project · NJIT marketplace research', status: 'Research published · Product in progress', description: 'A shared research and decision record for a proposed campus marketplace. The documentation is published; the marketplace workflow is not implemented in the inspected repository.', role: 'I researched pickup coordination, revised decision D3 and the hypothetical buyer persona P1, and committed the documentation under Jovandon9. Pickup/status implementation and QA remain planned.', href: '/portfolio/group', website: 'https://vvm3-it.github.io/campus-marketplace/', code: 'https://github.com/vvm3-IT/campus-marketplace', detail: 'Read group case study' }
 ]
 </script>
 
@@ -51,6 +51,7 @@ const projects = [
               <h3>{{ project.title }}</h3><span class="portfolio-status">{{ project.status }}</span>
               <p>{{ project.description }}</p>
               <h4>My part · documented so far</h4><p>{{ project.role }}</p>
+              <a class="project-website" :href="project.website" :aria-label="`Visit ${project.title} website`">Visit project website ↗</a>
               <a :href="withBase(project.href)">{{ project.detail }} →</a>
               <a :href="project.code">Open project code ↗</a>
             </div>
@@ -107,6 +108,8 @@ const projects = [
 .portfolio-card p { line-height: 1.8; margin: 16px 0; color: var(--muted); }
 .portfolio-card .portfolio-kicker { color: var(--accent); }
 .portfolio-card h4 { font-weight: 700; font-size: 14px; }
+.portfolio-card a.project-website { display: inline-block; padding: 10px 16px; border: 1px solid #d94358; border-radius: 6px; background: #b9233a; color: #fff; text-decoration: none; }
+.portfolio-card a.project-website:hover { background: #ca2942; border-color: #ff8c95; }
 .portfolio-card a { display: block; margin-top: 16px; }
 .portfolio-layout a { color: var(--accent); font-weight: 600; text-decoration: underline; text-underline-offset: 5px; }
 .portfolio-layout a:hover { color: #ffd3da; }
