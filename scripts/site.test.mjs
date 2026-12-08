@@ -50,6 +50,7 @@ test('all rendered local links, anchors, and assets resolve under the Pages base
       if (url.origin !== origin) continue
       // Published sibling projects share this GitHub Pages host but are not local portfolio files.
       const siblingPages = new Set([
+        'https://jovandon9.github.io/is117-brand-studio/',
         'https://jovandon9.github.io/is117-brand-studio/shop-a.html',
         'https://jovandon9.github.io/is117-brand-studio/shop-b.html',
         'https://jovandon9.github.io/is117-brand-studio/build-ab.html'
