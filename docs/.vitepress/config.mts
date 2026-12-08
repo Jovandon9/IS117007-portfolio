@@ -2,6 +2,7 @@ import { defineConfig } from 'vitepress'
 
 export default defineConfig({
   lang: 'en-US',
+  appearance: false,
   title: 'Jovan Fernandez',
   description: 'Jovan Fernandez — aspiring civil engineer, IT student, and a portfolio of documented course projects.',
   base: '/IS117007-portfolio/',
@@ -9,7 +10,7 @@ export default defineConfig({
   lastUpdated: true,
   head: [
     ['link', { rel: 'icon', type: 'image/svg+xml', href: '/IS117007-portfolio/favicon.svg' }],
-    ['meta', { name: 'theme-color', content: '#142e3b' }],
+    ['meta', { name: 'theme-color', content: '#0e0e11' }],
     ['meta', { property: 'og:title', content: 'Jovan Fernandez — Portfolio' }],
     ['meta', { property: 'og:description', content: 'Aspiring civil engineer. Explore my coursework, contributions and project decisions.' }]
   ],
@@ -19,8 +20,13 @@ export default defineConfig({
     siteTitle: 'Jovan Fernandez',
     nav: [
       { text: 'Portfolio', link: '/portfolio/b' },
-      { text: 'Build / Improve record', link: '/build-ab' },
-      { text: 'Career research', items: [
+      { text: 'Projects', items: [
+        { text: 'Iced-T · T-shirt storefront', link: '/portfolio/tshirt' },
+        { text: 'Campus Marketplace · Group project', link: '/portfolio/group' }
+      ] },
+      { text: 'Résumé', link: '/portfolio/resume' },
+      { text: 'More', items: [
+        { text: 'Build / Improve record', link: '/build-ab' },
         { text: 'AI Career Atlas', link: '/' },
         { text: 'Internships & entry-level jobs', link: '/guide/remote-jobs' },
         { text: 'Explore roles', link: '/roles/' },

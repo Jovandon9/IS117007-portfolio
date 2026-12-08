@@ -1,3 +1,16 @@
+---
+pageClass: portfolio-document
+---
+
+<nav class="document-nav" aria-label="Portfolio pages">
+  <a href="./b">← Portfolio</a>
+  <a href="./tshirt">Iced-T</a>
+  <a href="./group">Group project</a>
+  <a href="./resume">Résumé</a>
+</nav>
+
+<p class="document-eyebrow">01 / Brand design & storefront</p>
+
 # Iced-T — T-shirt case study
 
 **Published demo store with two layouts and browser-local fake orders.** Updated December 4, 2026. No real orders, payments or delivery.

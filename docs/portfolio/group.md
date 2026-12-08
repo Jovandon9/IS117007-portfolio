@@ -1,3 +1,16 @@
+---
+pageClass: portfolio-document
+---
+
+<nav class="document-nav" aria-label="Portfolio pages">
+  <a href="./b">← Portfolio</a>
+  <a href="./tshirt">Iced-T</a>
+  <a href="./group">Group project</a>
+  <a href="./resume">Résumé</a>
+</nav>
+
+<p class="document-eyebrow">02 / Collaborative project</p>
+
 # Campus Marketplace — group case study
 
 **Research documentation published; marketplace product still in progress.** Updated December 4, 2026. This same case-study URL will be updated as the team finishes.

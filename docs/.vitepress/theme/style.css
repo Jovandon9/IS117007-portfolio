@@ -1,44 +1,70 @@
-:root {
-  --vp-c-brand-1: #176a58;
-  --vp-c-brand-2: #23816d;
-  --vp-c-brand-3: #176a58;
-  --vp-c-brand-soft: rgba(23, 106, 88, .1);
-  --vp-c-bg: #faf9f6;
-  --vp-c-bg-alt: #f1f0eb;
-  --vp-c-bg-soft: #f0efea;
-  --vp-c-bg-elv: #fffefa;
-  --vp-c-text-1: #182f39;
-  --vp-c-text-2: #52636a;
-  --vp-c-text-3: #687980;
-  --vp-c-divider: #dbdfda;
+:root, .dark {
+  color-scheme: dark;
+  --vp-c-brand-1: #ff8c95;
+  --vp-c-brand-2: #ffb3ba;
+  --vp-c-brand-3: #b9233a;
+  --vp-c-brand-soft: #ed3b551a;
+  --vp-c-bg: #0e0e11;
+  --vp-c-bg-alt: #09090c;
+  --vp-c-bg-soft: #19191f;
+  --vp-c-bg-elv: #202027;
+  --vp-c-text-1: #f6f2f3;
+  --vp-c-text-2: #c6bec2;
+  --vp-c-text-3: #a69ba2;
+  --vp-c-divider: #373039;
+  --vp-c-gutter: #373039;
+  --vp-c-border: #51434c;
+  --vp-c-default-1: #77717b;
+  --vp-c-default-2: #49434e;
+  --vp-c-default-3: #29252e;
+  --vp-c-default-soft: #ffffff0d;
+  --vp-c-neutral: #f6f2f3;
+  --vp-c-neutral-inverse: #0e0e11;
   --vp-font-family-base: 'Inter', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-  --vp-home-hero-name-color: #176a58;
+  --vp-home-hero-name-color: #ff8c95;
   --vp-home-hero-image-background-image: none;
-  --vp-button-brand-border: transparent;
-  --vp-button-brand-bg: #176a58;
-  --vp-button-brand-hover-bg: #115544;
-  --vp-button-alt-bg: #e6ebe5;
-  --vp-button-alt-hover-bg: #d8e2d9;
+  --vp-button-brand-border: #d94358;
+  --vp-button-brand-text: #ffffff;
+  --vp-button-brand-bg: #b9233a;
+  --vp-button-brand-hover-border: #ef6274;
+  --vp-button-brand-hover-text: #ffffff;
+  --vp-button-brand-hover-bg: #ca2942;
+  --vp-button-alt-text: #f6f2f3;
+  --vp-button-alt-bg: #29252e;
+  --vp-button-alt-hover-text: #ffffff;
+  --vp-button-alt-hover-bg: #40313a;
+  --vp-nav-bg-color: #0e0e11;
+  --vp-sidebar-bg-color: #09090c;
+  --vp-code-block-bg: #161419;
+  --vp-code-bg: #ffffff0d;
+  --vp-c-tip-1: #ff8c95;
+  --vp-c-tip-soft: #ed3b551a;
 }
 
-.dark {
-  --vp-c-brand-1: #7cdbc0;
-  --vp-c-brand-2: #68cab0;
-  --vp-c-brand-3: #247b65;
-  --vp-c-brand-soft: rgba(105, 214, 187, .14);
-  --vp-c-bg: #12242d;
-  --vp-c-bg-alt: #0e1e26;
-  --vp-c-bg-soft: #1c323b;
-  --vp-c-bg-elv: #1d3540;
-  --vp-c-text-1: #e9eee9;
-  --vp-c-text-2: #b0c2c5;
-  --vp-c-text-3: #9cafb5;
-  --vp-c-divider: #30464d;
-  --vp-home-hero-name-color: #7cdbc0;
-  --vp-button-brand-bg: #247b65;
-  --vp-button-brand-hover-bg: #2c9076;
-  --vp-button-alt-bg: #253e47;
-  --vp-button-alt-hover-bg: #304d58;
+::selection { background: #a5223d; color: #fff; }
+.VPNavBar { border-bottom: 1px solid var(--vp-c-divider); }
+.VPNavBarMenuLink.active { color: var(--vp-c-brand-1) !important; }
+.VPFooter { background: #09090c; }
+.vp-doc a { text-underline-offset: 4px; }
+a:focus-visible, button:focus-visible { outline: 2px solid #ff8c95; outline-offset: 5px; }
+
+/* The project case studies and résumé share an editorial reading surface. */
+.portfolio-document .VPDoc { background: radial-gradient(ellipse at 85% 0%, #5b162629, transparent 55%); }
+.portfolio-document .vp-doc { padding: 36px; background: #151318; border: 1px solid #373039; border-top: 3px solid #c82e48; border-radius: 0 0 16px 16px; }
+.portfolio-document .vp-doc h1 { font-size: clamp(32px, 4vw, 46px); line-height: 1.16; letter-spacing: -.035em; }
+.portfolio-document .vp-doc h2 { margin-top: 40px; border-top-color: #45313d; padding-top: 26px; }
+.portfolio-document .vp-doc h3 { color: #ffb3ba; }
+.portfolio-document .vp-doc p, .portfolio-document .vp-doc li { line-height: 1.85; }
+.portfolio-document .vp-doc strong { color: #fff; }
+.portfolio-document .document-eyebrow { color: #ff8c95; font-size: 11px; font-weight: 750; letter-spacing: .16em; text-transform: uppercase; margin: 0 0 20px; }
+.portfolio-document .document-nav { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 28px; padding-bottom: 22px; border-bottom: 1px solid #373039; }
+.portfolio-document .document-nav a { font-size: 13px; color: #f6f2f3; padding: 7px 12px; border: 1px solid #59404c; border-radius: 6px; text-decoration: none; }
+.portfolio-document .document-nav a:hover { background: #36202b; border-color: #ff8c95; }
+@media(max-width:640px) { .portfolio-document .vp-doc { padding: 24px 18px; } }
+@media print {
+  .portfolio-document .vp-doc { background: white; color: black; border: none; padding: 0; }
+  .portfolio-document .vp-doc :is(h1,h2,h3,strong,a) { color: black; }
+  .portfolio-document .document-nav, .VPNav, .VPDocAside, .VPFooter { display: none !important; }
 }
 
 .VPNavBarTitle .title { font-weight: 750; letter-spacing: -.5px; }

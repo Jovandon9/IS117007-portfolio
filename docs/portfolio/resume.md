@@ -1,3 +1,16 @@
+---
+pageClass: portfolio-document
+---
+
+<nav class="document-nav" aria-label="Portfolio pages">
+  <a href="./b">← Portfolio</a>
+  <a href="./tshirt">Iced-T</a>
+  <a href="./group">Group project</a>
+  <a href="./resume">Résumé</a>
+</nav>
+
+<p class="document-eyebrow">Profile / Education & experience</p>
+
 # Jovan Fernandez — résumé draft
 
 IT student pursuing a career direction toward civil engineering, confirmed December 4, 2026. Interested in designing realistic AI evaluation tasks, analyzing mistakes and improving AI's usefulness for tedious engineering work. Motivated by the design, construction and maintenance of everyday infrastructure. Current coursework and experience include software development and technical project coordination. This résumé does not claim a civil-engineering degree, license or engineering project experience.
