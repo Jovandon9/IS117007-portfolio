@@ -2,8 +2,8 @@
 import { withBase } from 'vitepress'
 defineProps<{ variant: 'a' | 'b' }>()
 const projects = [
-  { id: '01', title: 'Iced-T', category: 'Brand design · T-shirt storefront', status: 'Implemented demo', description: 'A restrained storefront for a classic white tee. Audience, typography, and voluntary interactions support a confident brand.', role: 'I guided the AI by choosing archetypes and themes and narrowing the project requirements. The record also documents my audience and visual-direction choices.', href: '/portfolio/tshirt', website: 'https://jovandon9.github.io/is117-brand-studio/', code: 'https://github.com/Jovandon9/is117-brand-studio', detail: 'Read T-shirt case study' },
-  { id: '02', title: 'Campus Marketplace', category: 'Group project · NJIT marketplace research', status: 'Research published · Product in progress', description: 'A shared research and decision record for a proposed campus marketplace. The documentation is published; the marketplace workflow is not implemented in the inspected repository.', role: 'I researched pickup coordination, revised decision D3 and the hypothetical buyer persona P1, and committed the documentation under Jovandon9. Pickup/status implementation and QA remain planned.', href: '/portfolio/group', website: 'https://vvm3-it.github.io/campus-marketplace/', code: 'https://github.com/vvm3-IT/campus-marketplace', detail: 'Read group case study' }
+  { id: '01', title: 'Iced-T', category: 'Brand design · T-shirt storefront', status: 'Implemented demo', description: 'A restrained storefront for a classic white tee. Audience, typography, and voluntary interactions support a confident brand.', role: 'I guided the AI by choosing archetypes and themes and narrowing the project requirements. The record also documents my audience and visual-direction choices.', href: '/portfolio/tshirt', website: 'https://jovandon9.github.io/is117-brand-studio/shop-a.html', websiteLabel: 'Open Iced-T store demo', code: 'https://github.com/Jovandon9/is117-brand-studio', detail: 'Read T-shirt case study' },
+  { id: '02', title: 'Campus Marketplace', category: 'Group project · NJIT marketplace research', status: 'Research published · Product in progress', description: 'A shared research and decision record for a proposed campus marketplace. The documentation is published; the marketplace workflow is not implemented in the inspected repository.', role: 'I researched pickup coordination, revised decision D3 and the hypothetical buyer persona P1, and committed the documentation under Jovandon9. Pickup/status implementation and QA remain planned.', href: '/portfolio/group', website: 'https://vvm3-it.github.io/campus-marketplace/demo-a.html', websiteLabel: 'Open marketplace demo', code: 'https://github.com/vvm3-IT/campus-marketplace', detail: 'Read group case study' }
 ]
 </script>
 
@@ -51,7 +51,7 @@ const projects = [
               <h3>{{ project.title }}</h3><span class="portfolio-status">{{ project.status }}</span>
               <p>{{ project.description }}</p>
               <h4>My part · documented so far</h4><p>{{ project.role }}</p>
-              <a class="project-website" :href="project.website" :aria-label="`Visit ${project.title} website`">Visit project website ↗</a>
+              <a class="project-website" :href="project.website" :aria-label="project.websiteLabel">{{ project.websiteLabel }} ↗</a>
               <a :href="withBase(project.href)">{{ project.detail }} →</a>
               <a :href="project.code">Open project code ↗</a>
             </div>
